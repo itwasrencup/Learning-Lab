@@ -166,4 +166,8 @@ async def catadvanced(ctx, text):
     image_url = get_ultracat_image_url(text)
     await ctx.send(image_url)
 
+@bot.command()
+async def gethelp(ctx):
+    await ctx.send("wip")
+
 bot.run(secret)
